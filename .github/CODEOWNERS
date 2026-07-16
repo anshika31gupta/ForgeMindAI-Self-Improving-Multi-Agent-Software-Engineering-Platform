@@ -1,0 +1,16 @@
+# ForgeMind AI Repository Code Ownership Assignment
+
+# Global core architectural boundaries
+*                                              @architecture-team
+
+# Backend specific agents pipelines
+/backend/app/agents/hermes/                    @orchestrator-leads
+/backend/app/agents/openclaw/                  @coding-agents-leads
+/backend/app/agents/slack/                     @channels-leads
+
+# Database and core schemas
+/backend/app/database/                         @database-reliability-engineers
+/backend/app/models/                           @database-reliability-engineers
+
+# Frontend NextJS boundaries
+/frontend/                                     @ui-ux-engineering-team

@@ -1,0 +1,6 @@
+{
+  "name": "ForgeMind AI Architect",
+  "description": "Production-grade multi-agent software engineering repository architect, interactive handbook, and ZIP scaffold generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

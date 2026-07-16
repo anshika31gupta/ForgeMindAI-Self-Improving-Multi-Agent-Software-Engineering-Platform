@@ -1,0 +1,23 @@
+# Continuous Integration Scaffold for ForgeMind AI Monorepo
+name: CI Suite
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend-lint-test:
+    name: Backend Diagnostics (Python 3.13)
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Checkout repository structure"
+        run: echo "Initiating Day-0 repository snapshot verification..."
+
+  frontend-lint-test:
+    name: Frontend Diagnostics (React 19 / Next.js 15)
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Checkout repository structure"
+        run: echo "Checking NextJS 15 workspace static layout..."
