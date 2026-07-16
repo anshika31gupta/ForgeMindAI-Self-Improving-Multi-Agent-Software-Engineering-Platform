@@ -1,6 +1,0 @@
-{
-  "name": "ForgeMind AI",
-  "description": "An immersive developer cockpit and autonomous execution dashboard for continuous deployment orchestration.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
